@@ -1,0 +1,45 @@
+.status-message {
+  margin: 0;
+  padding: 18px;
+  border-radius: 16px;
+  background: #f8fafc;
+  color: #526077;
+}
+
+.status-message.error {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.item-list {
+  display: grid;
+  gap: 14px;
+}
+
+.item-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.item-id {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #b45309;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: #172033;
+  text-transform: capitalize;
+}
+
+p {
+  margin: 0;
+  color: #526077;
+  line-height: 1.6;
+}

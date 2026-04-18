@@ -1,0 +1,13 @@
+@if (isLoading()) {
+  <p class="status-message">Loading items...</p>
+} @else if (error()) {
+  <p class="status-message error">{{ error() }}</p>
+} @else {
+  <div class="item-list">
+    <article class="item-card" *ngFor="let item of items()">
+      <span class="item-id">Post {{ item.id }}</span>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.body }}</p>
+    </article>
+  </div>
+}

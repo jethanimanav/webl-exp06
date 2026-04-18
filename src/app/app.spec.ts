@@ -1,10 +1,19 @@
 import { TestBed } from '@angular/core/testing';
 import { App } from './app';
+import { ApiService } from './api';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
+      providers: [
+        {
+          provide: ApiService,
+          useValue: {
+            getItems: async () => [],
+          },
+        },
+      ],
     }).compileComponents();
   });
 
@@ -14,10 +23,10 @@ describe('App', () => {
     expect(app).toBeTruthy();
   });
 
-  it('should render title', async () => {
+  it('should render the main heading', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, angular-api-demo');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Manav WEBL Exp 06');
   });
 });
